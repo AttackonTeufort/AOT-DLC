@@ -1,6 +1,6 @@
 "UnlitGeneric"
 {
-	"$baseTexture" "hud/leaderboard_class_demopan"
+	"$baseTexture" "hud/leaderboard_class_demopan_2"
 	"$vertexcolor" 1
 	"$no_fullbright" 1
 	"$ignorez" 1
