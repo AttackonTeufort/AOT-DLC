@@ -1,6 +1,16 @@
 ## Attack on Teufort DLC
 This is the optional content pack for the Attack on Teufort gamemode. You can play without it. With it you see the custom robot icons and hear the custom sounds of servers that use them. The missions that come with AOT use none of them.
 
+### What is in it
+---
+| Folder | What it is | Size |
+| --- | --- | --- |
+| `materials` and `sound` | The robot icons and the sounds | 86 MB |
+| `maps` | 43 community maps, each with its navigation mesh, the road map the robots walk by | 2.1 GB |
+| `navs` | More navigation meshes, for server owners. TF2 does not read this folder: a server needs `<map>.nav` in its `maps` folder. AOT makes a missing mesh itself, so most servers need none of them | 290 MB |
+
+The two GitHub ways below download all of it, about 2.4 GB once unpacked. The Google Drive way is a 77 MB zip with the icons and sounds only, as they were on 21 June 2020.
+
 ### Installation
 ---
 
@@ -28,7 +38,7 @@ If you already know how to do this, skip ahead.
 4. Open the zip file, then the `AOT-DLC-master` folder in it, and extract what is inside that folder into `AOT DLC`. `AOT DLC` must then hold the `materials` and `sound` folders themselves.
 
 #### Manual via Google Drive
-1. Click [here](https://drive.google.com/file/d/1aXBCLmij9WkD9DyOxvhRJlCA4Lt5xJpf/view) to download the whole pack via Google Drive.
+1. Click [here](https://drive.google.com/file/d/1aXBCLmij9WkD9DyOxvhRJlCA4Lt5xJpf/view) to download the icons and sounds via Google Drive (77 MB, from 21 June 2020). It has no maps, misses the three countdown sounds, and its giant Demopan icon shows no picture. For those, use one of the GitHub ways.
 2. Find your tf/custom folder location. For example, the standard Team Fortress 2 installation on a 64 bit OS under the C drive looks like this: `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom`
 3. Create a folder inside your tf/custom folder named `AOT DLC`.
 4. Extract the contents of the zip file into the newly created `AOT DLC` folder.
@@ -51,10 +61,7 @@ When there is an update to the content pack, this repository will update.
 4. Open the zip file, then the `AOT-DLC-master` folder in it, and extract what is inside that folder into it, over the old files. `AOT DLC` must then hold the `materials` and `sound` folders themselves.
 
 #### Manual via Google Drive
-1. Click [here](https://drive.google.com/file/d/1aXBCLmij9WkD9DyOxvhRJlCA4Lt5xJpf/view) to download the whole pack via Google Drive.
-2. Find your tf/custom folder location. For example, the standard Team Fortress 2 installation on a 64 bit OS under the C drive looks like this: `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom`
-3. Create a folder inside your tf/custom folder named `AOT DLC`.
-4. Extract the contents of the zip file into the newly created `AOT DLC` folder.
+That zip does not change. To get newer files, delete your `AOT DLC` folder and install the pack again in one of the GitHub ways.
 
 ## Troubleshooting
 There may be some issues with your installation preventing you from seeing and hearing the custom content.
@@ -65,9 +72,8 @@ Type ```snd_restart``` into your Team Fortress 2 developer console.
 #### Guaranteed Solution
 If the first method didn't work, try the following.
 1. Close Team Fortress 2.
-2. Go to ```C:/Program Files (x86)/Steam/steamapps/common/Team Fortress 2/tf/sound``` (may or may not have (x86) depending on your computer).
-3. Delete the file named ```sound.cache```.
-4. Go back to the ```tf/``` folder and go into ```download/sound```
-5. Delete the file named ```sound.cache```.
-6. Boot up Team Fortress 2.
-7. If you still cannot hear it, type ```snd_restart``` into your Team Fortress 2 developer console.
+2. Go to ```C:/Program Files (x86)/Steam/steamapps/common/Team Fortress 2/tf/custom/AOT DLC/sound``` (may or may not have (x86) depending on your computer).
+3. Delete the file named ```sound.cache```. It is TF2's own list of the sounds in that folder, and TF2 writes a new one.
+4. Go back to the ```tf/``` folder and do the same in ```sound``` and in ```download/sound```.
+5. Boot up Team Fortress 2.
+6. If you still cannot hear it, type ```snd_restart``` into your Team Fortress 2 developer console.
